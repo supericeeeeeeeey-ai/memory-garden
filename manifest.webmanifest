@@ -1,0 +1,20 @@
+{
+  "name": "拾光花园 · 家庭记忆模板",
+  "short_name": "拾光花园",
+  "description": "一座会生长的家庭记忆花园演示模板。",
+  "lang": "zh-CN",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5edde",
+  "theme_color": "#f5edde",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "翻开记忆花墙", "short_name": "记忆花墙", "url": "./#gardenArchive" },
+    { "name": "读给妈妈的信", "short_name": "给妈妈的信", "url": "./#letter" }
+  ]
+}
